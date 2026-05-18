@@ -1,0 +1,23 @@
+{
+  "name": "simple-todo",
+  "version": "0.0.0",
+  "description": "",
+  "main": "tmp/index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jgrayson676/simple-todo.git"
+  },
+  "private": true,
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@tsconfig/node24": "^24.0.4",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6"
+  }
+}

@@ -1,0 +1,6 @@
+simple-todo.db
+identifier.sqlite
+.idea
+node_modules
+dist
+tmp
